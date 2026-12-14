@@ -1,0 +1,12 @@
+# Built binaries
+/terraform-provider-boodskap
+/terraform-provider-boodskap_*
+/dist/
+*.exe
+
+# What a local run of tofu or terraform leaves
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
